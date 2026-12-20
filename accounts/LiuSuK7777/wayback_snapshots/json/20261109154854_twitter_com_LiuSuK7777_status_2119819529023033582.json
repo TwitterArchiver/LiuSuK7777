@@ -1,0 +1,248 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1504799211799265282",
+    "conversation_id": "2119792030884978869",
+    "created_at": "2026-11-09T15:48:54.000Z",
+    "display_text_range": [
+      17,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T16:48:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119819529023033582"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1969723910561423360",
+          "start": 0,
+          "username": "Yutsuru_kamuxiy"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119819529023033582",
+    "in_reply_to_user_id": "1969723910561423360",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119797218588885394",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Yutsuru_kamuxiy 本地跑的也会吗"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1504799211799265282",
+        "conversation_id": "2119792030884978869",
+        "created_at": "2026-11-09T15:48:54.000Z",
+        "display_text_range": [
+          17,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T16:48:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119819529023033582"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1969723910561423360",
+              "start": 0,
+              "username": "Yutsuru_kamuxiy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119819529023033582",
+        "in_reply_to_user_id": "1969723910561423360",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119797218588885394",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Yutsuru_kamuxiy 本地跑的也会吗"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1969723910561423360",
+        "conversation_id": "2119792030884978869",
+        "created_at": "2026-11-09T14:20:15.000Z",
+        "display_text_range": [
+          12,
+          48
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T15:20:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119797218588885394"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1504799211799265282",
+              "start": 0,
+              "username": "LiuSuK7777"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119797218588885394",
+        "in_reply_to_user_id": "1504799211799265282",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 21,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119792030884978869",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@LiuSuK7777 蓝牙的或者usb转c口的都可以其实，但是模拟器的话，延迟问题会被放大吧？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-03-18T12:37:55.000Z",
+        "description": "这里是流苏 现居杭州 生产日期🍰2008.02.29 舞萌/东方/Arcaea/明日方舟/三角洲/火影 q3860174763 不想被性骚扰，请不要对我发情",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "error.com",
+                "end": 23,
+                "expanded_url": "http://error.com",
+                "start": 0,
+                "url": "https://t.co/bOY8ch1wVD"
+              }
+            ]
+          }
+        },
+        "id": "1504799211799265282",
+        "is_identity_verified": false,
+        "location": "error",
+        "most_recent_tweet_id": "2119819529023033582",
+        "name": "流苏",
+        "pinned_tweet_id": "2098307744801636435",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1504799211799265282/1760452671",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109281428903170048/giFvTc0a_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4250,
+          "following_count": 2841,
+          "like_count": 34020,
+          "listed_count": 15,
+          "media_count": 1776,
+          "tweet_count": 36282
+        },
+        "url": "https://t.co/bOY8ch1wVD",
+        "username": "LiuSuK7777",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-09-21T11:22:39.000Z",
+        "description": "When I wish upon a star...\n可以叫我鹤\n 想到什么发什么/高强度刷推/随机刷新在评论区/随机fo\n超级夜猫子，欢迎找我聊天⭐️！\n随便拍点|抽象推文，完全清水！不会翻车！\n全部图片为手机直出仅调滤镜",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/kamuxiy",
+                "end": 23,
+                "expanded_url": "http://www.github.com/kamuxiy",
+                "start": 0,
+                "url": "https://t.co/hu2Wjji5F1"
+              }
+            ]
+          }
+        },
+        "id": "1969723910561423360",
+        "is_identity_verified": false,
+        "location": "梦",
+        "most_recent_tweet_id": "2119815762982600939",
+        "name": "遊鹤",
+        "pinned_tweet_id": "2072603336260591886",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1969723910561423360/1758454587",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117059012986556416/8tImsuzA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 148,
+          "following_count": 316,
+          "like_count": 1379,
+          "listed_count": 0,
+          "media_count": 70,
+          "tweet_count": 236
+        },
+        "url": "https://t.co/hu2Wjji5F1",
+        "username": "Yutsuru_kamuxiy",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

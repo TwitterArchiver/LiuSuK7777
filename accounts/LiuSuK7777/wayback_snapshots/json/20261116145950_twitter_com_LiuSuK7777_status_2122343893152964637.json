@@ -1,0 +1,225 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1504799211799265282",
+    "conversation_id": "2122288504541782143",
+    "created_at": "2026-11-16T14:59:50.000Z",
+    "display_text_range": [
+      17,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T15:59:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122343893152964637"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1152572128383967232",
+          "start": 0,
+          "username": "Capricornus2003"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122343893152964637",
+    "in_reply_to_user_id": "1152572128383967232",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122299238440984773",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Capricornus2003 我不好"
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2122299238440984773].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2122299238440984773",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2122299238440984773"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1504799211799265282",
+        "conversation_id": "2122288504541782143",
+        "created_at": "2026-11-16T14:59:50.000Z",
+        "display_text_range": [
+          17,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T15:59:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122343893152964637"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1152572128383967232",
+              "start": 0,
+              "username": "Capricornus2003"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122343893152964637",
+        "in_reply_to_user_id": "1152572128383967232",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122299238440984773",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Capricornus2003 我不好"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-03-18T12:37:55.000Z",
+        "description": "这里是流苏 现居杭州 生产日期🍰2008.02.29 舞萌/东方/Arcaea/明日方舟/三角洲/火影 q3860174763 不想被性骚扰，请不要对我发情",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "error.com",
+                "end": 23,
+                "expanded_url": "http://error.com",
+                "start": 0,
+                "url": "https://t.co/bOY8ch1wVD"
+              }
+            ]
+          }
+        },
+        "id": "1504799211799265282",
+        "is_identity_verified": false,
+        "location": "error",
+        "most_recent_tweet_id": "2122343893152964637",
+        "name": "流苏",
+        "pinned_tweet_id": "2098307744801636435",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1504799211799265282/1760452671",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109281428903170048/giFvTc0a_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4248,
+          "following_count": 2840,
+          "like_count": 34018,
+          "listed_count": 15,
+          "media_count": 1785,
+          "tweet_count": 36308
+        },
+        "url": "https://t.co/bOY8ch1wVD",
+        "username": "LiuSuK7777",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-07-20T13:33:03.000Z",
+        "description": "可以叫咱03（\n是喵喵，猫じゃないです（\n是音ゲー人（玩 #arcaea ptt10.8 #Phigros #orzmic\n東方好き ゆっくり茶番劇好き 音ゲー以外の実況見ない（\n是支持多語言交流的笨蛋（中/日/英/架空語\n不介意跨性別交流 但是不想看到吵架\n歡迎跟咱友好交流喵（",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 36,
+                "start": 29,
+                "tag": "arcaea"
+              },
+              {
+                "end": 53,
+                "start": 45,
+                "tag": "Phigros"
+              },
+              {
+                "end": 61,
+                "start": 54,
+                "tag": "orzmic"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "youtube.com/@Shinebright_D…",
+                "end": 23,
+                "expanded_url": "http://www.youtube.com/@Shinebright_Diamond-03",
+                "start": 0,
+                "url": "https://t.co/0eiGY8YqOH"
+              }
+            ]
+          }
+        },
+        "id": "1152572128383967232",
+        "is_identity_verified": false,
+        "location": "山外",
+        "most_recent_tweet_id": "2112468426379702727",
+        "name": "那個呆萌",
+        "pinned_tweet_id": "2077350544793022906",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1152572128383967232/1654083780",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1531964518758510593/le2ggENO_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 150,
+          "following_count": 2167,
+          "like_count": 9348,
+          "listed_count": 1,
+          "media_count": 80,
+          "tweet_count": 1434
+        },
+        "url": "https://t.co/0eiGY8YqOH",
+        "username": "Capricornus2003",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
